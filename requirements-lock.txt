@@ -1,5 +1,5 @@
 # Locked dependencies for NLP-Sarcasm-Detection
-fastapi==0.115.6
+fastapi==0.162.5
 uvicorn==0.34.0
 pydantic==2.10.4
 slowapi==0.1.9
